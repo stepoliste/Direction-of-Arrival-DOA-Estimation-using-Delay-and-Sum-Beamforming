@@ -4,6 +4,8 @@ This project implements **spatial filtering techniques for Direction of Arrival 
 
 The work was developed as part of a **Digital Audio and Array Processing (DAAP)** assignment.
 
+<img width="281" height="669" alt="Screenshot 2026-01-28 alle 12 36 22" src="https://github.com/user-attachments/assets/b05c6e46-72f4-4000-ab18-7404880150f6" />
+
 ---
 
 ## 📌 Overview
